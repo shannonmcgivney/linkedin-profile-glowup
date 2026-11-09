@@ -1,0 +1,10 @@
+{
+  "name": "linkedin-profile-glowup",
+  "version": "1.0.0",
+  "description": "A 9-step LinkedIn profile makeover for students: photo, banner, headline, mobile headline, About hook, About story + CTA, jargon cleanup, Featured section and proof-filled posts, plus a full-profile audit.",
+  "author": {
+    "name": "McGivney Media",
+    "email": "shannon@mcgivneymedia.com"
+  },
+  "keywords": ["linkedin", "personal-brand", "career", "profile", "students"]
+}
