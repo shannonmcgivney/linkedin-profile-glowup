@@ -2,7 +2,9 @@
 
 Nine Claude skills, one for each fix that turns a LinkedIn profile from "job title and a default banner" into something that brings in opportunities. There's also an audit skill that scores your whole profile and walks you through the fixes in order.
 
-**[⬇️ Download the pack](https://github.com/shannonmcgivney/linkedin-profile-glowup/releases/latest/download/LinkedIn-Glow-Up-Pack-UNZIP-FIRST.zip)** (or grab just the 10 skill zips from [`claude-ai-uploads/`](claude-ai-uploads/)).
+**[⬇️ Download the pack](https://github.com/shannonmcgivney/linkedin-profile-glowup/releases/latest/download/LinkedIn-Glow-Up-Pack-UNZIP-FIRST.zip)** (or grab just the 10 skill zips from the [latest release](https://github.com/shannonmcgivney/linkedin-profile-glowup/releases/latest)).
+
+Use this link, not GitHub's green Code button, which zips the whole repo instead of just the skill.
 
 ## What's inside
 
